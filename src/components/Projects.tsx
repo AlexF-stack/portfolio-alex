@@ -35,10 +35,9 @@ export function Projects() {
 
       gsap.fromTo(
         rows,
-        { y: 36, opacity: 0 },
+        { y: 36 },
         {
           y: 0,
-          opacity: 1,
           stagger: 0.07,
           duration: 0.75,
           ease: "power3.out",
@@ -50,7 +49,7 @@ export function Projects() {
             // If already in view / refresh miss, show anyway
             onRefresh(self) {
               if (self.progress > 0) {
-                gsap.set(rows, { opacity: 1, y: 0 });
+                gsap.set(rows, { y: 0 });
               }
             },
           },

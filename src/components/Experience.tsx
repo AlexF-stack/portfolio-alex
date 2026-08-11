@@ -18,10 +18,10 @@ export function Experience() {
 
       gsap.from(items, {
         x: -28,
-        autoAlpha: 0,
         stagger: 0.1,
         duration: 0.8,
         ease: "power3.out",
+        immediateRender: false,
         scrollTrigger: {
           trigger: track.current,
           start: "top 78%",

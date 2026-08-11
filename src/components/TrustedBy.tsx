@@ -19,10 +19,10 @@ export function TrustedBy() {
 
       gsap.from(items, {
         y: 24,
-        autoAlpha: 0,
         stagger: 0.05,
         duration: 0.7,
         ease: "power3.out",
+        immediateRender: false,
         scrollTrigger: {
           trigger: root.current,
           start: "top 85%",

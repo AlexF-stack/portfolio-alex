@@ -1,7 +1,10 @@
 import { SiteNav } from "@/components/SiteNav";
 import { Hero } from "@/components/Hero";
+import { Services } from "@/components/Services";
 import { TrustedBy } from "@/components/TrustedBy";
 import { About } from "@/components/About";
+import { Testimonials } from "@/components/Testimonials";
+import { CaseStudy } from "@/components/CaseStudy";
 import { TrainerProfiles } from "@/components/TrainerProfiles";
 import { Projects } from "@/components/Projects";
 import { Experience } from "@/components/Experience";
@@ -17,8 +20,11 @@ export default function Home() {
       <Cursor />
       <SiteNav />
       <Hero />
+      <Services />
       <TrustedBy />
       <About />
+      <Testimonials />
+      <CaseStudy />
       <TrainerProfiles />
       <Projects />
       <Experience />

@@ -22,6 +22,81 @@ export const profile = {
   tagline: "Du cahier des charges à la mise en production.",
   pitch:
     "Développeur fullstack basé à Cotonou, spécialisé dans l'écosystème Next.js / TypeScript / Supabase. Tous mes projets présentés ici sont livrés et en production — sites corporate, produits web et GenIA.",
+  services: [
+    {
+      id: "corporate",
+      title: "Site corporate & vitrine",
+      description:
+        "De la maquette au déploiement Vercel — sites institutionnels, landing pages et vitrines premium pour PME et holdings.",
+      deliverables: [
+        "Next.js + TypeScript",
+        "Responsive & SEO",
+        "Déploiement prod",
+      ],
+    },
+    {
+      id: "product",
+      title: "Produit web & SaaS",
+      description:
+        "MVP et produits métier — auth, dashboards, intégrations Supabase/Prisma, parcours utilisateur complets.",
+      deliverables: [
+        "Architecture full stack",
+        "Auth & base de données",
+        "Itérations rapides",
+      ],
+    },
+    {
+      id: "formation",
+      title: "Formation IA & accompagnement",
+      description:
+        "Via GenIA et Top Trainer Academy — montée en compétences IA pour jeunes, entreprises et organismes de formation.",
+      deliverables: [
+        "Ateliers pratiques",
+        "Projets concrets",
+        "Certification",
+      ],
+    },
+  ],
+  testimonials: [
+    {
+      quote:
+        "Alex a livré notre site corporate HERNA en production avec une qualité visuelle et technique au niveau international. Réactif, structuré, autonome de bout en bout.",
+      author: "Équipe HERNA HOLDING",
+      role: "Direction",
+      org: "HERNA HOLDING",
+    },
+    {
+      quote:
+        "Un développeur qui comprend le produit, pas seulement le code. GenIA et nos projets web avancent vite grâce à son approche Next.js / Supabase.",
+      author: "GenIA",
+      role: "Programme formation IA",
+      org: "GenIA",
+    },
+    {
+      quote:
+        "Formations claires, simulations IA pertinentes et certifications vérifiables — exactement ce qu'on attend d'un formateur sur Top Trainer Academy.",
+      author: "Top Trainer Academy",
+      role: "Plateforme formation",
+      org: "toptrainer.academy",
+    },
+  ],
+  caseStudy: {
+    title: "HERNA HOLDING",
+    subtitle: "Site corporate pan-africain — de zéro à la production",
+    problem:
+      "Une holding pan-africaine avait besoin d'une vitrine institutionnelle crédible : multilingue, motion soignée, plaquette téléchargeable et déploiement fiable pour des interlocuteurs internationaux.",
+    approach: [
+      "Architecture Next.js App Router avec i18n FR/EN",
+      "Design system navy & or aligné à l'identité HERNA",
+      "Animations GSAP/Framer Motion pour une immersion corporate",
+      "Pipeline Vercel — preview, prod, domaine custom",
+    ],
+    result:
+      "Site live sur herna.vercel.app — vitrine institutionnelle livrée, utilisée en contexte corporate et filiales (Mashal Equipment).",
+    stack: ["Next.js", "TypeScript", "Tailwind", "i18n", "Vercel"],
+    href: "https://herna.vercel.app",
+    image: "/projects/herna.jpg",
+  },
   languages: [
     { name: "Fon", level: "Natif" },
     { name: "Français", level: "Professionnel" },

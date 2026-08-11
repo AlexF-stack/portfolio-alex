@@ -122,6 +122,7 @@ export function Contact() {
               width={28}
               height={28}
               className="h-7 w-7 object-contain opacity-90"
+              aria-hidden
             />
             <p>
               © {new Date().getFullYear()} {profile.name} · {profile.org} ·{" "}

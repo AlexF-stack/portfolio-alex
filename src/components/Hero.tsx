@@ -27,8 +27,8 @@ export function Hero() {
 
       const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
 
-      tl.from(q(".hero-media"), { y: 40, scale: 0.96, opacity: 0, duration: 1.2 }, 0)
-        .from(q(".hero-mark"), { y: 16, autoAlpha: 0, duration: 0.7 }, 0.15)
+      tl.from(q(".hero-media"), { y: 40, scale: 0.96, duration: 1.2 }, 0)
+        .from(q(".hero-mark"), { y: 16, duration: 0.7 }, 0.15)
         .from(
           q(".split-word"),
           { yPercent: 110, stagger: 0.045, duration: 0.9 },
@@ -36,7 +36,7 @@ export function Hero() {
         )
         .from(
           q(".hero-fade"),
-          { y: 22, autoAlpha: 0, stagger: 0.08, duration: 0.7 },
+          { y: 22, stagger: 0.08, duration: 0.7 },
           0.45,
         );
 
@@ -122,12 +122,11 @@ export function Hero() {
             </Magnetic>
             <Magnetic strength={0.25}>
               <a
-                href={profile.cvPath}
-                download={profile.cvFilename}
+                href="#contact"
                 className="btn-ghost px-6 py-3 text-sm font-medium"
                 data-cursor
               >
-                Télécharger le CV
+                Discuter d&apos;un projet
               </a>
             </Magnetic>
           </div>

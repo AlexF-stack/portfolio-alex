@@ -33,10 +33,10 @@ export function Skills() {
 
       gsap.from(".skill-panel", {
         y: 36,
-        autoAlpha: 0,
         stagger: 0.1,
         duration: 0.75,
         ease: "power3.out",
+        immediateRender: false,
         scrollTrigger: {
           trigger: root.current,
           start: "top 70%",

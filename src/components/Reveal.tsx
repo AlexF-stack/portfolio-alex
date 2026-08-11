@@ -31,13 +31,14 @@ export function Reveal({
 
       gsap.fromTo(
         el,
-        { autoAlpha: 0, y },
+        { y, opacity: 1 },
         {
-          autoAlpha: 1,
           y: 0,
+          opacity: 1,
           duration: 0.9,
           delay,
           ease: "power3.out",
+          immediateRender: false,
           scrollTrigger: {
             trigger: el,
             start: "top 88%",

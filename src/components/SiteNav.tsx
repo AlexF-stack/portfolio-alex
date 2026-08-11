@@ -9,6 +9,7 @@ import { gsap, useGSAP, registerGsap } from "@/lib/gsap";
 registerGsap();
 
 const links = [
+  { href: "#services", label: "Services" },
   { href: "#confiance", label: "Confiance" },
   { href: "#formateur", label: "Formateur" },
   { href: "#projets", label: "Projets" },
@@ -32,7 +33,6 @@ export function SiteNav() {
     () => {
       gsap.from(".nav-item", {
         y: -16,
-        autoAlpha: 0,
         stagger: 0.06,
         duration: 0.7,
         ease: "power3.out",
@@ -86,12 +86,11 @@ export function SiteNav() {
         <div className="nav-item flex items-center gap-2">
           <Magnetic>
             <a
-              href={profile.cvPath}
-              download={profile.cvFilename}
+              href="#contact"
               className="btn-primary hidden px-4 py-2 text-xs tracking-wide sm:inline-flex md:text-sm"
               data-cursor
             >
-              Télécharger le CV
+              Discuter d&apos;un projet
             </a>
           </Magnetic>
           <button
@@ -130,11 +129,11 @@ export function SiteNav() {
               </a>
             ))}
             <a
-              href={profile.cvPath}
-              download={profile.cvFilename}
+              href="#contact"
               className="btn-primary mt-2 w-fit px-4 py-2 text-sm"
+              onClick={() => setOpen(false)}
             >
-              Télécharger le CV
+              Discuter d&apos;un projet
             </a>
           </div>
         </div>

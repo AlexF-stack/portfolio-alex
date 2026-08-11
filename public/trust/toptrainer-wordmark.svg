@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 318 64" width="318" height="64" fill="none" role="img" aria-labelledby="tt-logo-title">
+  <title id="tt-logo-title">TopTrainer.academy</title>
+  <g transform="translate(0 4) scale(0.875)">
+    <rect width="64" height="64" rx="14" fill="#0F172A"/>
+    <polygon points="32,13 54,24 32,35 10,24" fill="#F97316"/>
+    <polygon points="10,33 32,44 54,33 54,41 32,52 10,41" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(72, 0)">
+    <text x="0" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif"
+          font-size="29" font-weight="850" fill="#0F172A" letter-spacing="-0.03em">TopTrainer</text>
+    <text x="139" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif"
+          font-size="21" font-weight="750" fill="#C2410C" letter-spacing="-0.01em">.academy</text>
+  </g>
+</svg>
